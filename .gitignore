@@ -1,0 +1,11 @@
+.codex/
+.codex-*/
+.codex-*.png
+.vscode/
+Library/
+logo.png.png
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

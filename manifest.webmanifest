@@ -1,0 +1,19 @@
+{
+  "name": "The Success Path Attendance System",
+  "short_name": "Attendance",
+  "id": "./",
+  "start_url": "./Attendance_System.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Hosted mobile-ready attendance app for The Success Path Library.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
